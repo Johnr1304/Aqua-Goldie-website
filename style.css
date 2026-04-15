@@ -1,0 +1,70 @@
+.navbar {
+    padding: 12px 20px;
+}
+
+.nav-hover {
+    position: relative;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.nav-hover::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #00b4d8;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+}
+
+.nav-hover:hover::after {
+    width: 100%;
+}
+
+.nav-hover:hover {
+    color: #00b4d8 !important;
+}
+
+.nav-link.active {
+    color: #00b4d8 !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.carousel-inner img{
+    height: 750px;
+}
+
+.carousel-caption {
+    top: 30px; 
+    font-size: 60px;
+    color: #fbf2f2;
+    text-align: center;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
